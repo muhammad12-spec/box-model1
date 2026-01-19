@@ -1,0 +1,22 @@
+ul{
+    list-style-type: disc;
+    background-color: lightsalmon;
+list-style-position: outside;
+margin: 0px;
+list-style: ;
+}
+
+ul li{
+    background-color: orange;
+}
+ li::after{
+    /* content:url(images.png); */ */
+    /* width: 15px;
+    height: 1; */
+    border: 10px solid red;
+}
+ol{
+    list-style-type:lower-alpha ;
+   list-style-type: upper-alpha;
+    list-style-type:upper-roman;
+}

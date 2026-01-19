@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* @keyframes[blinking]{
+    from{
+        background-color: red;
+    }   
+    to{
+        background-color: yellow;
+    }
+  
+} */
+@keyframes blinking{
+    0%{
+        background-color: red;
+        border-radius: 60%;
+        transform: 360deg;
+    }
+    50%{
+        background-color: yellow;
+    }
+    100%{
+        background-color: red;
+    }
+}
+.container{
+    width: 300px;
+    height: 300px;
+    margin: 20px;
+     animation-name: blinking;
+    animation-duration: 4s;
+    border: 1px solid;
+    animation-iteration-count: infinite;
+    animation-delay: 2s; */
+    border: 1px solid;
+}
+@keyframes chakar{
+    0%{
+       left: o;
+       
+    }
+    25%{
+        left: 100px;
+        top: 100px;
+        background-color: blue;
+    }
+    50%{
+        left: 100px;
+        top: 0;
+         background-color: green;
+    }
+    75%{
+        left: 0;
+        top: 100px;
+        background-color: yellow;
+    }
+    100%{
+        left: 0;
+        top: 0; 
+        background-color: red;
+    }
+
+
+
+
+
+}
+.container-2{
+    width: 100px;
+    height: 100px;
+    margin: 20px;
+    border: 1px solid;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    animation-iteration-count: infinite;
+    border: 1px solid;
+    animation-name: chakar;
+    position: relative;
+    animation-duration: 4s;
+    margin: auto;
+    color: red;
+    animation-direction: alternate-reverse;
+    animation-fill-mode: forwards;
+}   

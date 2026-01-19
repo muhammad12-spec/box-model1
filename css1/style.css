@@ -1,0 +1,28 @@
+h2{
+    color: blue;
+    font-size: 50px;
+    border: 20px;
+}
+div{
+    width: 50%;
+    border: ipx solid green;
+    font-size: 30px;
+}
+*{
+    padding: 20px;
+    margin: 10px;
+    box-sizing: ;
+}
+.note{
+    border: 1px solid red;
+}
+.container{
+    border: 1px solid blue;
+}
+.child{
+    color: chocolate;
+}
+/* child selector */
+.section_1{
+    color: gray;
+}

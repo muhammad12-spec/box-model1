@@ -1,0 +1,54 @@
+/* h1[id]{
+    color: blue;
+}
+p[class][id]{
+    background-color: brown;
+} */
+ /* p[class="para" ]{
+    font-size: x-large;
+ } */
+  /* p[class~="detail" ]{
+    color: blueviolet;
+  } */
+   /* p[class="para detail desc"]{
+    color: darkolivegreen;
+   } */
+    /* p[class^="p"]{
+       font-size: 30px;
+    } */
+     /* p[class$="sc"]{
+        font-style: italic;
+     } */
+      /* input[type*="ex"]{
+        border-radius: 50px;
+      } */
+       /* input[class*="tex"]{
+        border-radius: 50px;
+       } */
+        h1[id]{
+            color: blue;
+        }
+        p[class]{
+            background-color: aqua;
+        }
+        p[class="para"]{
+            font-size: 30px;
+        }
+        p[class~="detail"]{
+            color: blueviolet;
+        }
+        p[class="para detail desc"]{
+            color: bisque;
+        }
+        p[class^="p"]{
+            font-size: 30px;
+        }
+        p[class$=""]{
+            font-style: italic;
+        }
+        p[type*="ex"]{
+            border-radius: 50px;
+        }
+        input[class*="text"]{
+            border-radius: 40px;
+        }

@@ -1,0 +1,29 @@
+table,td,th{
+    border: 1px solid black;
+    border collapse: collapse;
+    width: 100%;
+}
+td,th{
+    /* padding:15px;
+    text-align: center;
+} */
+ width: 25%;
+ height: 50px;
+}
+td{
+    text-align: center; 
+    width:25% ;
+}
+.top-left-cell{
+    border-radius: 10p  x 0 0 0;
+}
+.top-right-cell{
+    border-radius: 0 10px 0 0;
+}
+.bottom-left-cell{  
+    border-radius: 0 0 0 10px;
+}
+.bottom-right-cell{
+    border-radius: 0 0 10px 0;
+
+}

@@ -1,0 +1,18 @@
+.img{
+    image-attechment: fixed;
+    width: 200%;
+    border: 400px;
+    margin: auto;
+}
+
+
+
+.subject{
+    width: 40%;
+    margin: auto;
+    border: 100px solid black;
+    padding: 20px;
+    background: linear-gradient(to right, red , yellow , green);
+    text-align: center;
+    
+}

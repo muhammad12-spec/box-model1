@@ -1,0 +1,92 @@
+/* /* input{
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    padding: 10px;
+    color: aqua;
+}
+input:focus [type:text] ,[type=password],[type=email]{
+    border: 1 px solid #555;
+     outline : none;
+     border-radius: 8px;
+     padding: 5px;
+     color : red;    
+}
+label{
+    color: blue;
+}
+form{
+    border: 1px solid #f1f1f1;
+    padding: 20px;
+    border-radius: 10px;
+    width: 30%;
+    margin: auto;
+}
+button{
+    background-color: blue;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}   
+button:hover{
+    background-color: darkblue;
+} */
+ /* form{
+    border: 2px solid #f1f1f1;
+    padding: 20px;
+    border-radius: 10px;
+    width: 30%;
+    margin: auto;
+ }
+    input{
+        border: 2px solid #ccc;
+        border-radius: 4px;
+        padding: 10px;
+        color: aqua;
+        width: 90%;
+        margin-bottom: 15px;
+    /* } */
+   
+   /* input[type="submit"]:hover{
+        background-color: darkblue;
+        box-shadow: 5px|5px|5px|grey;
+        cursor: pointer;         
+    } 
+    input[type="submit"]{
+        font: size 25px;
+        color: rgb(241, 241, 241);
+        background-color: burlywood; */
+    /* } */ */ */
+form{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+fieldset{
+    border: 1px solid #ccc;
+    margin: 25%;
+    padding: 25px 15px;
+    border-radius: 8px;
+    box-shadow: 10px 10px 15px grey;
+}
+input{
+    display: block;
+    width: 90%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  
+}
+input[type="submit"]{
+    background-color:rgb(24, 146,73);
+    color: #fff;
+    border: none;
+}
+input[type="submit"]:hover{
+    background-color: rgb(12, 92, 46);
+    box-shadow: 5px 5px 5px#ccc;
+    cursor:url(../../images/cursor.png),auto;
+}
+

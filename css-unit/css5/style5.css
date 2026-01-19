@@ -1,0 +1,26 @@
+/* p{ */
+    /* line-height: 50px; */
+    /* word-spacing: 3px; */
+    /* letter-spacing: 4px; */
+}{
+    /* vertical-align: text-top; */
+ /*   vertical-align: baseline; */
+    /* vertical-align: text-bottom; */
+    /* vertical-align: middle; */
+}
+/* h1{ */
+     /* text-shadow: 5px 10px 12px red; */
+}.container{
+    width: 100px;
+    /* height: 100px; */
+    /* border: 1px solid; */
+}
+h1::first-letter{
+    font-size: 24px;
+    color: brown;
+    font-weight: bold;
+    background-color: blue;
+}
+p::first-line{
+    background-color: aquamarine;
+}
